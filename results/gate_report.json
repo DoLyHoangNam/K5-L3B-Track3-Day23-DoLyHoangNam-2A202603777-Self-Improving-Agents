@@ -1,0 +1,79 @@
+{
+  "base_hash": "964ede15b100d6215f1234a16d2165c93deacaf6119de153417ed8f2e63e973c",
+  "cand_hash": "b302b5836ef45c54894b2fb60fba726f5106012c6a600b9559adc22394c4a45b",
+  "decision": "ACCEPT",
+  "exit_code": 0,
+  "lock_hash": "bddf98e361c72182b2cdd5da8b5b3c78548fa74181e47e29e949f02a9e8f075f",
+  "prereg_hash": "bc36f1224f4aef95bcb91edd1280ad5fb0d11705844737b6233e838aba30abee",
+  "reasons": [
+    "Đạt mọi ngưỡng đã khóa"
+  ],
+  "stats": {
+    "b": 8,
+    "base_tokens_per_task": 466.55,
+    "c": 0,
+    "c_protected": 0,
+    "cand_tokens_per_task": 528.05,
+    "ci_pp": [
+      10.0,
+      30.0
+    ],
+    "critical": 0,
+    "delta_pp": 20.0,
+    "flips": [
+      {
+        "direction": "b",
+        "family": "chunk",
+        "protected": false,
+        "task_id": "val-chunk-09ac7d7dec"
+      },
+      {
+        "direction": "b",
+        "family": "chunk",
+        "protected": false,
+        "task_id": "val-chunk-0cb759c88b"
+      },
+      {
+        "direction": "b",
+        "family": "chunk",
+        "protected": false,
+        "task_id": "val-chunk-3877a78313"
+      },
+      {
+        "direction": "b",
+        "family": "chunk",
+        "protected": true,
+        "task_id": "val-chunk-89d0ae5397"
+      },
+      {
+        "direction": "b",
+        "family": "chunk",
+        "protected": false,
+        "task_id": "val-chunk-aca6163b3d"
+      },
+      {
+        "direction": "b",
+        "family": "merge_config",
+        "protected": false,
+        "task_id": "val-merge-config-ab1d9cd77f"
+      },
+      {
+        "direction": "b",
+        "family": "normalize_name",
+        "protected": false,
+        "task_id": "val-normalize-name-9e8f1ddaab"
+      },
+      {
+        "direction": "b",
+        "family": "round_money",
+        "protected": false,
+        "task_id": "val-round-money-a9c0827bec"
+      }
+    ],
+    "n": 40,
+    "n00": 12,
+    "n11": 20,
+    "p_value": 0.0078125,
+    "token_increase_pct": 13.181866895295252
+  }
+}
