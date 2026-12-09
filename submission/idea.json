@@ -1,8 +1,12 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "Prompt v0 thiếu quy tắc xử lý ca biên cho chunk (từ chối input rỗng và size không dương, giữ batch cuối không đủ cỡ) và moving_average (từ chối window không dương hoặc lớn hơn độ dài input kể cả input rỗng), khiến các tác vụ dev thuộc hai nhóm này qua test visible nhưng trượt evaluator.",
+  "lesson": "When chunking items into batches, keep the final partial batch and reject empty input or nonpositive size. For moving averages, compute rolling means and reject a nonpositive window or a window longer than the input, including empty input.",
+  "evidence_task_ids": [
+    "dev-chunk-50ce085b3a",
+    "dev-chunk-5a0b7d48d0",
+    "dev-chunk-f227677edf"
+  ],
+  "predicted_delta_pp": 15.0,
+  "predicted_token_change_pct": 8.0
 }
