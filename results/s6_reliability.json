@@ -1,0 +1,64 @@
+{
+  "alerted_weeks": [
+    3,
+    4
+  ],
+  "drift_threshold": 0.85,
+  "note": "Ở mode mock tất định nên cả 3 lượt ra kết quả giống nhau (pass@3 = pass^3).",
+  "pass_all_3": 0.7,
+  "pass_at_3": 0.7,
+  "runs": [
+    {
+      "config": "candidates/v1",
+      "mode": "mock",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "passed": 28,
+      "run": 1,
+      "seed": 2311,
+      "split": "val",
+      "total": 40
+    },
+    {
+      "config": "candidates/v1",
+      "mode": "mock",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "passed": 28,
+      "run": 2,
+      "seed": 2311,
+      "split": "val",
+      "total": 40
+    },
+    {
+      "config": "candidates/v1",
+      "mode": "mock",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "passed": 28,
+      "run": 3,
+      "seed": 2311,
+      "split": "val",
+      "total": 40
+    }
+  ],
+  "weekly_drift": [
+    {
+      "alert": false,
+      "rate": 0.94,
+      "week": 1
+    },
+    {
+      "alert": false,
+      "rate": 0.91,
+      "week": 2
+    },
+    {
+      "alert": true,
+      "rate": 0.84,
+      "week": 3
+    },
+    {
+      "alert": true,
+      "rate": 0.79,
+      "week": 4
+    }
+  ]
+}

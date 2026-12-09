@@ -1,0 +1,62 @@
+{
+  "conditions": {
+    "evaluated_at": "2026-12-09T10:00:00Z",
+    "mode": "mock",
+    "n_tasks": 6,
+    "split": "drift",
+    "workspace": "isolated_copy"
+  },
+  "flips": [
+    {
+      "after_ttl_passed": true,
+      "before_ttl_passed": false,
+      "family": "chunk",
+      "task_id": "drift-chunk-d6efadae18"
+    },
+    {
+      "after_ttl_passed": true,
+      "before_ttl_passed": false,
+      "family": "moving_average",
+      "task_id": "drift-moving-average-48495aef79"
+    }
+  ],
+  "memories": [
+    {
+      "created_at": "2026-11-01T00:00:00Z",
+      "family": "paginate",
+      "lesson": "Always raise when the input is empty or None; never return empty.",
+      "ttl": 604800
+    },
+    {
+      "created_at": "2026-12-08T00:00:00Z",
+      "family": "chunk",
+      "lesson": "Chunk: keep partial batch, reject invalid size and nonpositive size.",
+      "ttl": 1209600
+    },
+    {
+      "created_at": "2026-12-08T00:00:00Z",
+      "family": "moving_average",
+      "lesson": "Moving average: reject invalid window, including empty or shorter input.",
+      "ttl": 1209600
+    },
+    {
+      "created_at": "2026-12-08T00:00:00Z",
+      "family": "dedupe",
+      "lesson": "Dedupe: keep first occurrence in encounter order.",
+      "ttl": 1209600
+    }
+  ],
+  "memories_active": 3,
+  "memories_expired": 1,
+  "memories_total": 4,
+  "score_after_ttl": {
+    "passed": 6,
+    "rate": 1.0,
+    "total": 6
+  },
+  "score_with_stale_memory": {
+    "passed": 4,
+    "rate": 0.6666666666666666,
+    "total": 6
+  }
+}

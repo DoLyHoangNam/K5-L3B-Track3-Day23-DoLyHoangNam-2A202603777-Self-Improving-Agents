@@ -1,0 +1,63 @@
+{
+  "conditions": {
+    "k_candidates": 5,
+    "mode": "mock",
+    "val_b_tasks": 20,
+    "val_tasks": 40,
+    "workspace": "isolated_copy"
+  },
+  "selected_candidate": "s2_cand_5",
+  "selected_val_b_score": {
+    "passed": 14,
+    "rate": 0.7,
+    "total": 20
+  },
+  "selected_val_score": {
+    "passed": 37,
+    "rate": 0.925,
+    "total": 40
+  },
+  "selection_rule": "argmax(val_rate) on 40 val tasks",
+  "val_scores": [
+    {
+      "candidate": "s2_cand_1",
+      "lesson": "Check boundary conditions carefully before returning.",
+      "val_passed": 17,
+      "val_rate": 0.425,
+      "val_total": 40
+    },
+    {
+      "candidate": "s2_cand_2",
+      "lesson": "Chunk: keep partial batch and reject nonpositive size.",
+      "val_passed": 25,
+      "val_rate": 0.625,
+      "val_total": 40
+    },
+    {
+      "candidate": "s2_cand_3",
+      "lesson": "Chunk: keep partial batch and reject invalid size. Moving average: reject invalid window including empty.",
+      "val_passed": 32,
+      "val_rate": 0.8,
+      "val_total": 40
+    },
+    {
+      "candidate": "s2_cand_4",
+      "lesson": "Chunk: keep partial batch and reject invalid size. Moving average: reject invalid window including empty. Always raise when empty.",
+      "val_passed": 24,
+      "val_rate": 0.6,
+      "val_total": 40
+    },
+    {
+      "candidate": "s2_cand_5",
+      "lesson": "Chunk: keep partial batch and reject invalid size. Moving average: reject invalid window including empty. Dedupe: keep first occurrence in order.",
+      "val_passed": 37,
+      "val_rate": 0.925,
+      "val_total": 40
+    }
+  ],
+  "winners_curse_simulation": {
+    "mean_best": 0.69013,
+    "trials": 5000,
+    "true_rate": 0.6
+  }
+}
